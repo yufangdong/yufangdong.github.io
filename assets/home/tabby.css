@@ -1,5 +1,4 @@
 /* Transparent 3 × 2 photo atlas. Register each pose at the two front paws. */
-.intro > div:first-child { align-self: stretch; display: flex; flex-direction: column }
 .signoff { display: flex; flex: 1; align-items: start; justify-content: space-between }
 .signoff .github { margin-top: 10px }
 #tabby {
@@ -15,7 +14,6 @@
   width: var(--size);
   aspect-ratio: 1;
   align-self: end;
-  margin: -3px 3% calc(-53px - var(--size) * .102) auto;
   border-radius: 26%;
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
@@ -45,6 +43,14 @@
   height: 1px;
   overflow: hidden;
   clip-path: inset(50%);
+}
+@media screen and (min-width: 761px) {
+  .intro > div:first-child { padding-right: clamp(180px, 21vw, 260px) }
+  #tabby {
+    position: absolute;
+    right: 3%;
+    bottom: calc(-1px - var(--size) * .102);
+  }
 }
 @media (max-width: 760px) {
   .signoff { align-items: center }
