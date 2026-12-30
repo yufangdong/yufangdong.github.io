@@ -26,6 +26,7 @@ main, nav, footer { width: min(1080px, 89%); margin: auto }
 nav, .links, .signature, footer, .github { display: flex; align-items: center }
 nav { height: 70px; gap: 34px; font-size: 15px; font-weight: 500 }
 .signature { font: bold 21px var(--serif); margin-right: auto; gap: 10px; letter-spacing: -.4px }
+.signature img { border-radius: 50%; object-fit: cover; object-position: 50% 17% }
 nav a { color: inherit }
 nav a:hover { text-decoration: none; color: var(--accent) }
 .links { height: 100%; gap: 32px }

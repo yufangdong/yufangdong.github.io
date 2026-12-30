@@ -22,7 +22,7 @@ repository               : "yufangdong/yufangdong.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "../assets/home/cell.svg"
+  avatar           : "../assets/home/avatar.webp"
   name             : "Yufang Dong"
   pronouns         : "she/her"  
   bio              : "PhD student in biomedical AI"
