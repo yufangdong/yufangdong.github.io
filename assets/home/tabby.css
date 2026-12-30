@@ -1,0 +1,54 @@
+/* Transparent 3 × 2 photo atlas. Register each pose at the two front paws. */
+.intro > div:first-child { align-self: stretch; display: flex; flex-direction: column }
+.signoff { display: flex; flex: 1; align-items: start; justify-content: space-between }
+.signoff .github { margin-top: 10px }
+#tabby {
+  --size: clamp(134px, 13vw, 162px);
+  --front: 50.5% 0%;
+  --left: 2.6% 0%;
+  --right: 97.7% 0%;
+  --tilt: 2.6% 100%;
+  --rest: 50% 100%;
+  --yawn: 97.5% 100%;
+  display: block;
+  position: relative;
+  width: var(--size);
+  aspect-ratio: 1;
+  align-self: end;
+  margin: -3px 3% calc(-53px - var(--size) * .102) auto;
+  border-radius: 26%;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+#tabby[hidden] { display: none }
+#tabby::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("tabby.webp") var(--front) / 300% 200% no-repeat;
+  clip-path: inset(0 0 1.5%);
+}
+#tabby::before {
+  content: "";
+  position: absolute;
+  inset: 89% 14% 2%;
+  background: radial-gradient(ellipse, #4e352a38, transparent 70%);
+}
+#tabby[data-gaze="left"]::after { background-position: var(--left) }
+#tabby[data-gaze="right"]::after { background-position: var(--right) }
+#tabby[data-gaze="tilt"]::after { background-position: var(--tilt) }
+#tabby[data-mood="happy"]::after { background-position: var(--rest) }
+#tabby[data-mood="yawn"]::after { background-position: var(--yawn) }
+#tabby span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+@media (max-width: 760px) {
+  .signoff { align-items: center }
+  .signoff .github { margin: 0 }
+  #tabby { --size: 130px; margin: 0 5% 0 auto }
+}
+@media print { #tabby { display: none } }
