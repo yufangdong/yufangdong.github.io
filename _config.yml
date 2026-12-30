@@ -9,35 +9,35 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Your Name / Site Title"
+title                    : "Yufang Dong"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "personal description"
-url                      : https://academicpages.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
+name                     : &name "Yufang Dong"
+description              : &description "Biomedical AI and single-cell image analysis"
+url                      : https://yufangdong.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "yufangdong/yufangdong.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "../assets/home/cell.svg"
   name             : "Yufang Dong"
   pronouns         : "she/her"  
-  bio              : "I am a student."
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : "PhD student in biomedical AI"
+  location         : "Shenzhen, China"
+  employer         : "CUHK-Shenzhen and Shenzhen Loop Area Institute"
   uri              : # URL
-  email            : "yufangdong@mail.nankai.edu.cn" 
+  email:
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  googlescholar:
   impactstory      : # URL
-  orcid            : "http://orcid.org/yourorcidurl"
+  orcid:
   semantic         : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed:
   researchgate     : # URL
   scopus           : # URL
 
@@ -45,12 +45,12 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : "yufangdong"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky:
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -155,9 +155,13 @@ analytics:
 # Reading Files
 include:
   - .htaccess
+exclude:
+  # Keep Academic Pages examples in the repository only.
+  - _posts
   - _pages
   - files
-exclude:
+  - talkmap
+  - markdown_generator
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -214,16 +218,16 @@ kramdown:
 # These settings control the types of collections used by the template
 collections:
   teaching:
-    output: true
+    output: false
     permalink: /:collection/:path/
   publications:
-    output: true
+    output: false
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 

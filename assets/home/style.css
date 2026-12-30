@@ -1,0 +1,104 @@
+* { box-sizing: border-box }
+:root {
+  --ink: #162e37;
+  --accent: #086e66;
+  --muted: #4e6269;
+  --line: #dae5e5;
+  --serif: Georgia, "Times New Roman", "Songti SC", SimSun, serif;
+  color: var(--ink);
+  background: #fdfefd;
+  font: 17px/1.65 "Segoe UI", system-ui, "Microsoft YaHei", sans-serif;
+  scroll-padding-top: 78px;
+}
+html[lang="zh"] [lang="en"], html[lang="en"] [lang="zh"], [hidden] { display: none }
+html[lang="zh"] .intro p { line-height: 1.95 }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth } }
+body, figure, p, h1, h2, h3 { margin: 0 }
+a { color: var(--accent); text-decoration: none }
+a:hover { text-decoration: underline; text-underline-offset: .23em }
+strong { font-weight: 600; color: var(--ink) }
+button, input { color: inherit; font: inherit; cursor: pointer; margin: 0 }
+button { border: 0; padding: 0; background: none; display: inline-flex; align-items: center; gap: 6px }
+button:hover { color: var(--accent) }
+:focus-visible { outline: 2px solid #14867d; outline-offset: 4px }
+header { background: #fdfefdf5; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5 }
+main, nav, footer { width: min(1080px, 89%); margin: auto }
+nav, .links, .signature, footer, figcaption, .github { display: flex; align-items: center }
+nav { height: 70px; gap: 34px; font-size: 15px; font-weight: 500 }
+.signature { font: bold 21px var(--serif); margin-right: auto; gap: 10px; letter-spacing: -.4px }
+nav a { color: inherit }
+nav a:hover { text-decoration: none; color: var(--accent) }
+.links { height: 100%; gap: 32px }
+.links a { display: grid; align-items: center; height: 100%; border-bottom: 2px solid transparent; padding-top: 2px }
+.links a[aria-current] { border-color: var(--accent); color: var(--accent) }
+#language { border-left: 1px solid var(--line); padding-left: 24px; font-size: 14px }
+#language svg { fill: none; stroke: currentColor; stroke-width: 1.6 }
+section { padding: 38px 0 45px; border-bottom: 1px solid var(--line) }
+.intro { display: grid; grid-template-columns: 1.42fr 1fr; align-items: center; gap: 5%; padding: 58px 0 52px }
+.intro:has(figure[hidden]) { display: block; max-width: 760px }
+h1, h2 { font-family: var(--serif); font-weight: 500; line-height: 1.15 }
+h1 { font-size: clamp(46px, 5vw, 65px); letter-spacing: -.052em }
+h1 span { display: inline-block; font-size: .46em; letter-spacing: .05em; margin-left: .28em; color: var(--muted) }
+.position { font-size: 20px; color: var(--accent); font-weight: 500; margin: 5px 0 22px }
+.intro p { color: #344a52; margin: 0 0 14px }
+.intro p a { font-weight: 500 }
+.github { width: fit-content; font-weight: 600; color: var(--ink); gap: 8px; font-size: 16px; margin-top: 22px }
+.github span { color: var(--accent); font-weight: 400 }
+figure { min-width: 0 }
+canvas { width: 100%; display: block; height: auto }
+figcaption { font-size: 13px; color: var(--muted); gap: 10px; justify-content: center; margin-top: 5px }
+#play { width: 32px; height: 32px; border-radius: 50%; border: 1px solid #bdd7d4; justify-content: center; color: var(--accent) }
+#play:hover { background: #e1f4ef }
+#play svg { fill: currentColor }
+input { accent-color: var(--accent); width: 34%; height: 30px }
+output { font-variant-numeric: tabular-nums }
+h2 { font-size: 35px; letter-spacing: -.035em; margin-bottom: 26px }
+.topics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4.5% }
+.topics article { --tone: #17877c }
+.topics article:nth-child(2) { --tone: #c66145 }
+.topics article:nth-child(3) { --tone: #7564ad }
+h3 { font-size: 19px; font-weight: 600; line-height: 1.4; letter-spacing: -.018em }
+.topics h3::before { display: inline-block; content: ''; width: 10px; height: 10px; border-radius: 60% 40% 50% 40%; margin: 0 10px 2px 0; background: var(--tone) }
+.topics p { color: var(--muted); font-size: 16px; margin-top: 9px }
+#publications h2 { margin-bottom: 8px }
+.papers article { display: grid; grid-template-columns: 9% 1fr; padding: 24px 0; font-size: 15px; color: var(--muted) }
+.papers article + article { border-top: 1px solid #e7eeed }
+.papers article:last-child { padding-bottom: 0 }
+.papers h3 a { color: var(--ink) }
+.papers h3 a:hover, cite { color: var(--accent) }
+.papers h3 a::after { content: '\00a0↗'; color: var(--accent); font-size: .87em }
+.papers p { margin: 5px 0 2px; font-size: 16px }
+time { font: 22px/1.25 var(--serif); color: var(--accent) }
+footer { justify-content: space-between; font-size: 14px; color: var(--muted); padding: 26px 0 36px }
+@media(max-width: 940px) {
+  .intro { grid-template-columns: 1.28fr 1fr; gap: 2% }
+  .topics { gap: 3% }
+  .topics h3 { font-size: 17px }
+  .papers article { grid-template-columns: 72px 1fr }
+}
+@media(max-width: 760px) {
+  :root { font-size: 16px; scroll-padding-top: 100px }
+  nav { flex-wrap: wrap; gap: 0; height: 96px; padding-top: 5px }
+  .links { order: 3; width: 100%; height: 42px; gap: 24px; font-size: 14px }
+  #language { border: none; height: 40px }
+  .intro, .topics { display: block }
+  section, .intro { padding: 32px 0 }
+  figure { max-width: 370px; margin: 14px auto 0 }
+  .position { font-size: 18px; margin: 5px 0 16px }
+  h1 { font-size: clamp(33px, 10vw, 52px) }
+  h1 span { margin-left: .12em }
+  h2 { font-size: 30px; margin-bottom: 22px }
+  .topics h3, .papers h3 { font-size: 18px }
+  .topics p { margin-top: 4px }
+  .topics article + article { margin-top: 22px }
+  .papers article { display: block; padding: 20px 0 }
+  time { display: block; font-size: 18px; margin-bottom: 7px }
+  .papers p { font-size: 15px }
+  .papers { overflow-wrap: anywhere }
+}
+@media print {
+  header, figure, footer { display: none }
+  .intro { display: block; padding-top: 0 }
+  main { width: 100% }
+  article { break-inside: avoid }
+}
