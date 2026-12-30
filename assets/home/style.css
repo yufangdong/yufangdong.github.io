@@ -45,6 +45,8 @@ h1 span { display: inline-block; font-size: .46em; letter-spacing: .05em; margin
 .github { width: fit-content; font-weight: 600; color: var(--ink); gap: 8px; font-size: 16px; margin-top: 22px }
 .github span { color: var(--accent); font-weight: 400 }
 h2 { font-size: 35px; letter-spacing: -.035em; margin-bottom: 26px }
+#research h2 { margin-bottom: 14px }
+#research > p { color: #344a52; margin-bottom: 24px; text-wrap: pretty }
 .topics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4.5% }
 .topics article { --tone: #17877c }
 .topics article:nth-child(2) { --tone: #c66145 }
